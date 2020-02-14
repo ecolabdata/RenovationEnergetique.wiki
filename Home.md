@@ -1,4 +1,5 @@
-Cette page réunit les différents éléments disponibles et parfois épars sur les données utiles dans le cadre de la préparation du [Hackathon “rénovation énergétique” des 23, 24 et 25 mars 2020](https://greentechverte.fr/2020/02/07/hackathon-renovation-energetique-les-23-24-et-25-mars-2020/). Il peut y en avoir d'autres ailleurs!
+Cette page réunit les différents éléments disponibles et parfois épars sur les données utiles dans le cadre de la préparation du [Hackathon “rénovation énergétique” des 23, 24 et 25 mars 2020](https://greentechverte.fr/2020/02/07/hackathon-renovation-energetique-les-23-24-et-25-mars-2020/). Il peut y en avoir d'autres ailleurs.
+Par ailleurs, le territoire de test est celui de Grenoble-Alpes Métropole : merci à eux!
 
 [Les données ouvertes de la Data Session “Rénovation énergétique”](https://greentechverte.fr/2019/12/18/les-donnees-de-la-data-session-transition-energetique/) du 19 décembre 2019.
 
@@ -14,4 +15,4 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 
 [Données DV3F](https://datafoncier.cerema.fr/ressources/donnee-dv3f) (CEREMA) : fichier des transactions immobilières fusionnée avec les Fichiers Fonciers pour l'estimation de la qualité du bâtiment en terme financiers. Tutoriel [ici.](http://doc-datafoncier.cerema.fr/dv3f/tuto/objectif_tutoriel)
 
-Liste des[données de Grenoble-Alpes Métropole](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Liste_donnees_gam.xlsx)
+Liste des [données de Grenoble-Alpes Métropole](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Liste_donnees_gam.xlsx)
