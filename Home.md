@@ -10,6 +10,8 @@ Nota : il est parfois fait référence à la Base RIS : c'était l'ancien nom de
 
 [Diagnostics de performance énergétique pour les bâtiments publics](https://www.data.gouv.fr/fr/datasets/diagnostics-de-performance-energetique-pour-les-batiments-publics/) (ADEME) (lien vers data.gouv.fr)
 
+[Observatoire des performances énergétiques](https://www.data.gouv.fr/fr/datasets/observatoire-des-performances-energetiques/) (CSTB) :  données de fichiers de simulations énergétiques (similaires au DPE en plus détaillé) pour les logements neufs.
+
 [Ressources sur les fichiers fonciers](https://datafoncier.cerema.fr/ressources/fichiers-fonciers) (CEREMA) : dictionnaire (notamment la page 8 qui indique la fiche référente en fonction d'une thématique), prise en main et approfondissement des informations sur les parcelles, locaux et propriétaires en France.
 Recense les ventes de biens fonciers réalisées au cours des cinq dernières années (sauf  Mayotte et Alsace-Moselle).
 
