@@ -15,4 +15,6 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 
 [Données DV3F](https://datafoncier.cerema.fr/ressources/donnee-dv3f) (CEREMA) : fichier des transactions immobilières fusionnée avec les Fichiers Fonciers pour l'estimation de la qualité du bâtiment en terme financiers. Tutoriel [ici.](http://doc-datafoncier.cerema.fr/dv3f/tuto/objectif_tutoriel)
 
+[Descriptif des données de la Caisse des dépôts](https://github.com/ecolabdata/RenovationEnergetique/blob/master/M%C3%A9tadonn%C3%A9es%20et%20dico%20bases%20CDC%20hackathon%20DHUP.xlsx) (fichier .xlsx)
+
 Liste des [données de Grenoble-Alpes Métropole](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Liste_donnees_gam.xlsx)
