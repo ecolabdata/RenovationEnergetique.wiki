@@ -2,9 +2,16 @@ Cette page réunit les différents éléments disponibles et parfois épars sur 
 
 [Les données ouvertes de la Data Session “Rénovation énergétique”](https://greentechverte.fr/2019/12/18/les-donnees-de-la-data-session-transition-energetique/) du 19 décembre 2019.
 
-Aides à la prise en main des données : [présentations réalisées lors de la data session](https://greentechverte.fr/2019/12/26/presentations-realisees-lors-de-la-data-session-renovation-energetique-le-19-decembre-2019/)
+Aides à la prise en main de ces données : [présentations réalisées lors de la data session](https://greentechverte.fr/2019/12/26/presentations-realisees-lors-de-la-data-session-renovation-energetique-le-19-decembre-2019/)
 
 [Descriptif des données de l'ADEME](https://github.com/ecolabdata/RenovationEnergetique/blob/master/ADEME%20-%20DPE%20-%20Structure%20des%20donn%C3%A9es.zip) : ce .zip comprend les structures de données et les métadonnées de l'Observatoire des DPE (Diagnostic de Performance Energétique), des coûts des travaux et de [Simul'aides](https://data.ademe.fr/datasets/couts-des-travaux-de-renovation-energetique) (simulateur des aides disponibles pour la rénovation énergétique).
-[Diagnostics de performance énergétique pour les bâtiments publics](https://www.data.gouv.fr/fr/datasets/diagnostics-de-performance-energetique-pour-les-batiments-publics/) (lien vers data.gouv.fr)
+Nota : il est parfois fait référence à la Base RIS : c'était l'ancien nom de l'actuelle base Faire.fr.
+
+[Diagnostics de performance énergétique pour les bâtiments publics](https://www.data.gouv.fr/fr/datasets/diagnostics-de-performance-energetique-pour-les-batiments-publics/)(ADEME) (lien vers data.gouv.fr)
+
+DV3F
+[Ressources sur les fichiers fonciers](https://datafoncier.cerema.fr/ressources/fichiers-fonciers) (CEREMA) : dictionnaire (notamment la page 8 qui indique la fiche référente en fonction d'une thématique), prise en main et approfondissement des informations sur les parcelles, locaux et propriétaires en France.
+Recense les ventes de biens fonciers réalisées au cours des cinq dernières années (sauf  Mayotte et Alsace-Moselle).
+
 
 Liste des[données de Grenoble-Alpes Métropole](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Liste_donnees_gam.xlsx)
