@@ -19,4 +19,6 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 
 [Descriptif des données de la Caisse des dépôts](https://github.com/ecolabdata/RenovationEnergetique/blob/master/M%C3%A9tadonn%C3%A9es%20et%20dico%20bases%20CDC%20hackathon%20DHUP.xlsx) (fichier .xlsx)
 
+Données du [CEREN](https://www.ceren.fr/publications/les-publications-du-ceren/), notamment [Données énergie 1990-2018 du secteur tertiaire](https://www.ceren.fr/download/882/) et [Données énergie 1990-2018 du secteur résidentiel ](https://www.ceren.fr/download/891/) (données ouvertes).
+
 Liste des [données de Grenoble-Alpes Métropole](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Liste_donnees_gam.xlsx)
