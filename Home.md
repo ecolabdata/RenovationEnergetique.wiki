@@ -21,4 +21,6 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 
 Données du [CEREN](https://www.ceren.fr/publications/les-publications-du-ceren/), notamment [Données énergie 1990-2018 du secteur tertiaire](https://www.ceren.fr/download/882/) et [Données énergie 1990-2018 du secteur résidentiel ](https://www.ceren.fr/download/891/) en France métropolitaine (données ouvertes sous réserve d'inscription).
 
+[Descriptif des données de consommation annuelle d'électricité](https://github.com/ecolabdata/RenovationEnergetique/blob/master/MAV_format%20de%20donn%C3%A9es_Enedis.xlsx) à maille adresse (Enedis) (fichier .xlsx) :  structure, notice, dictionnaire des variables et correspondance code NAF secteurs des données de consommation . La notice fait office de métadonnées. Elle explique notamment les différents niveaux d'agrégation adresse/rue/IRIS en fonction du nombre de points de livraison.
+
 Liste des [données de Grenoble-Alpes Métropole](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Liste_donnees_gam.xlsx)
