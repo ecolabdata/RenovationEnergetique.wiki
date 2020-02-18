@@ -1,6 +1,10 @@
 Cette page réunit les différents éléments disponibles et parfois épars sur les données utiles dans le cadre de la préparation du [Hackathon “rénovation énergétique” des 23, 24 et 25 mars 2020](https://greentechverte.fr/2020/02/07/hackathon-renovation-energetique-les-23-24-et-25-mars-2020/). Il peut y en avoir d'autres ailleurs!
 
-[Les données ouvertes de la Data Session “Rénovation énergétique”](https://greentechverte.fr/2019/12/18/les-donnees-de-la-data-session-transition-energetique/) du 19 décembre 2019
+[Les données ouvertes de la Data Session “Rénovation énergétique”](https://greentechverte.fr/2019/12/18/les-donnees-de-la-data-session-transition-energetique/) du 19 décembre 2019, notamment :
+* [Consommation annuelle d’électricité et gaz par commune et par secteur d’activité](https://opendata.agenceore.fr/explore/dataset/conso-elec-gaz-annuelle-par-secteur-dactivite-agregee-commune/information/) (Agence ORE)
+* [Consommation électriques détaillées des sites des ministères économiques financiers](https://data.economie.gouv.fr/explore/dataset/consommation-electriques-detaillees-des-sites-des-mef-sept2017-sept2018/information/)Consommation électriques détaillées des sites des ministères économiques financiers (sept 2017 à sept 2018)
+* [Statistiques de délivrance des certificats d'économie d'énergie-CEE](https://www.ecologique-solidaire.gouv.fr/comites-pilotage-lettres-dinformation-et-statistiques-du-dispositif-des-certificats-deconomies#e2)
+* et les bases de données de référence : [cadastre](https://www.data.gouv.fr/fr/datasets/plan-cadastral-informatise/), [adresse](https://www.data.gouv.fr/fr/datasets/base-adresse-nationale/), [population](https://www.data.gouv.fr/fr/datasets/population/#_).
 
 Aides à la prise en main des données : [présentations réalisées lors de la data session](https://greentechverte.fr/2019/12/26/presentations-realisees-lors-de-la-data-session-renovation-energetique-le-19-decembre-2019/)
 
