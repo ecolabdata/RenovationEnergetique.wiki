@@ -14,7 +14,6 @@ Nota :  dans le descriptif, il est parfois fait référence à la Base RIS : c'�
 
 [Diagnostics de performance énergétique pour les bâtiments publics-DPE](https://www.data.gouv.fr/fr/datasets/diagnostics-de-performance-energetique-pour-les-batiments-publics/) (lien vers data.gouv.fr)
 
-
 [Observatoire des performances énergétiques](https://www.data.gouv.fr/fr/datasets/observatoire-des-performances-energetiques/) (CSTB) :  données de fichiers de simulations énergétiques (similaires au DPE en plus détaillé) pour les logements neufs.
 
 [Ressources sur les fichiers fonciers](https://datafoncier.cerema.fr/ressources/fichiers-fonciers) (CEREMA) : dictionnaire (notamment la page 8 qui indique la fiche référente en fonction d'une thématique), prise en main et approfondissement des informations sur les parcelles, locaux et propriétaires en France.
@@ -25,5 +24,7 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 [Descriptif des données de la Caisse des dépôts](https://github.com/ecolabdata/RenovationEnergetique/blob/master/M%C3%A9tadonn%C3%A9es%20et%20dico%20bases%20CDC%20hackathon%20DHUP.xlsx) (fichier .xlsx)
 
 Données du [CEREN](https://www.ceren.fr/publications/les-publications-du-ceren/), notamment [Données énergie 1990-2018 du secteur tertiaire](https://www.ceren.fr/download/882/) et [Données énergie 1990-2018 du secteur résidentiel ](https://www.ceren.fr/download/891/) en France métropolitaine (données ouvertes sous réserve d'inscription).
+
+[Descriptif des données dites de l'article 179](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Metadonnees_Article%20179_SDES.xlsx) (MTES/SDES), données à l'adresse des consommations d'électricité de l'année 2018. Cet article du code de l'énergie prévoit la transmission aux personnes publiques, par les gestionnaires de réseaux de gaz, d’électricité ou de chaleur de données relatives à l’énergie dès lors que ces données sont utiles à l’accomplissement des compétences exercées par ces personnes publiques.
 
 Liste des [données de Grenoble-Alpes Métropole](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Liste_donnees_gam.xlsx)
