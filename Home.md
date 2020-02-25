@@ -27,7 +27,7 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 
 **CLOSEDATA** [Descriptif des données de la Caisse des dépôts](https://github.com/ecolabdata/RenovationEnergetique/blob/master/M%C3%A9tadonn%C3%A9es%20et%20dico%20bases%20CDC%20hackathon%20DHUP.xlsx) (fichier .xlsx)
 
-**CLOSEDATA** Données du [CEREN](https://www.ceren.fr/publications/les-publications-du-ceren/), notamment [Données énergie 1990-2018 du secteur tertiaire](https://www.ceren.fr/download/882/) et [Données énergie 1990-2018 du secteur résidentiel ](https://www.ceren.fr/download/891/) en France métropolitaine (données ouvertes sous réserve d'inscription).
+**CLOSEDATA** Données du [CEREN](https://www.ceren.fr/publications/les-publications-du-ceren/), notamment [Données énergie 1990-2018 du secteur tertiaire](https://www.ceren.fr/publications/telecharger-les-documents/download-id/882/) et [Données énergie 1990-2018 du secteur résidentiel ](https://www.ceren.fr/publications/telecharger-les-documents/download-id/891/) en France métropolitaine (données ouvertes sous réserve d'inscription).
 
 **OPENDATA** [Descriptif des données dites de l'article 179](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Metadonnees_Article%20179_SDES.xlsx) (MTES/SDES), données à l'adresse des consommations d'électricité de l'année 2018. Cet article du code de l'énergie prévoit la transmission aux personnes publiques, par les gestionnaires de réseaux de gaz, d’électricité ou de chaleur de données relatives à l’énergie dès lors que ces données sont utiles à l’accomplissement des compétences exercées par ces personnes publiques.
 
