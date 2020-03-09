@@ -34,4 +34,5 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 - Thermix, simulateur de systèmes de chauffage : descriptif des [énergies recommandées par le schéma directeur de l'énergie](https://github.com/ecolabdata/RenovationEnergetique/blob/master/GAM_Energies%20recommand%C3%A9es%20SDE.ods) (fichier .ods), [prise en main des données](https://github.com/ecolabdata/RenovationEnergetique/blob/master/191116_GT%20Thermix%20ALEC%20METRO.pptx) (fichier .pptx), [données de situation à la parcelle](https://github.com/ecolabdata/RenovationEnergetique/blob/master/GAM_thermix_parcelles.7z) (fichiers .shp compressés en .7z). Elles alimentent le site de la GAM en cours de développement [https://dev.metro-grenoble.thermix.org/](https://dev.metro-grenoble.thermix.org/).  
 - zones de développement prioritaire du réseau de chaleur urbain [principales](https://github.com/ecolabdata/RenovationEnergetique/blob/master/GAM_zone_developpement_prioritaire_rcu_principales.zip) et sur la commune de [Gières](https://github.com/ecolabdata/RenovationEnergetique/blob/master/GAM_zone_developpement_prioritaire_rcu_gieres.zip) (données .shp).
 - descriptif du registre d'immatriculation des copropriétés (source : ANAH)
-- 
+
+**OPENDATA** Descriptif des données mensuelles d'électricité pour les résidences principales, agrégées au code postal (Total Direct Energie)
