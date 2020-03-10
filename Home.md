@@ -19,7 +19,7 @@ Nota :  dans le descriptif, il est parfois fait référence à la Base RIS : c'�
 
 **OPENDATA** [Descriptif des données dites de l'article 179](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Metadonnees_Article%20179_SDES.xlsx) (MTES/SDES), données à l'adresse des consommations d'électricité de l'année 2018. Cet article du code de l'énergie prévoit la transmission aux personnes publiques, par les gestionnaires de réseaux de gaz, d’électricité ou de chaleur de données relatives à l’énergie dès lors que ces données sont utiles à l’accomplissement des compétences exercées par ces personnes publiques.
 
-**CLOSEDATA** [Observatoire des performances énergétiques](https://www.data.gouv.fr/fr/datasets/observatoire-des-performances-energetiques/) (CSTB) :  données de fichiers de simulations énergétiques (similaires au DPE en plus détaillé) pour les logements neufs.
+**OPENDATA** [Observatoire des performances énergétiques](https://www.data.gouv.fr/fr/datasets/observatoire-des-performances-energetiques/) (CSTB) :  données de fichiers de simulations énergétiques (similaires au DPE en plus détaillé) pour les logements neufs.
 
 **CLOSEDATA** [Ressources sur les fichiers fonciers](https://datafoncier.cerema.fr/ressources/fichiers-fonciers) (CEREMA) : dictionnaire (notamment la page 8 qui indique la fiche référente en fonction d'une thématique), prise en main et approfondissement des informations sur les parcelles, locaux et propriétaires en France.
 Recense les ventes de biens fonciers réalisées au cours des cinq dernières années (sauf  Mayotte et Alsace-Moselle).
