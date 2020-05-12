@@ -1,4 +1,4 @@
-Cette page réunit les différents éléments disponibles et parfois épars sur les données utiles dans le cadre de la préparation du [Hackathon “rénovation énergétique” des 23, 24 et 25 mars 2020](https://greentechverte.fr/2020/02/07/hackathon-renovation-energetique-les-23-24-et-25-mars-2020/). Il peut y en avoir d'autres ailleurs!
+Cette page réunit les différents éléments disponibles et parfois épars sur les données utiles dans le cadre de la préparation du [Hackathon “rénovation énergétique” des 11 juin 2020 et jours suivants](https://greentechverte.fr/2020/02/07/hackathon-renovation-energetique-les-23-24-et-25-mars-2020/). Il peut y en avoir d'autres ailleurs!
 Par ailleurs, le territoire de test est celui de Grenoble-Alpes Métropole : merci à eux!
 
 **Nota**: nous notons **RESTRAINEDATA** les données mises à disposition temporaire des participants du hackathon sous engagement de confidentialité. Voir le règlement pour plus d'informations.
