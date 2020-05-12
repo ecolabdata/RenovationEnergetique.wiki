@@ -1,7 +1,7 @@
 Cette page réunit les différents éléments disponibles et parfois épars sur les données utiles dans le cadre de la préparation du [Hackathon “rénovation énergétique” des 23, 24 et 25 mars 2020](https://greentechverte.fr/2020/02/07/hackathon-renovation-energetique-les-23-24-et-25-mars-2020/). Il peut y en avoir d'autres ailleurs!
 Par ailleurs, le territoire de test est celui de Grenoble-Alpes Métropole : merci à eux!
 
-**Nota**: nous notons **CLOSEDATA** les données mises à disposition temporaire des participants du hackathon. Voir le règlement pour plus d'informations.
+**Nota**: nous notons **RESTRAINEDATA** les données mises à disposition temporaire des participants du hackathon. Voir le règlement pour plus d'informations.
 
 **OPENDATA**
 [Les données ouvertes de la Data Session “Rénovation énergétique”](https://greentechverte.fr/2019/12/18/les-donnees-de-la-data-session-transition-energetique/) du 19 décembre 2019, notamment :
@@ -21,14 +21,14 @@ Nota :  dans le descriptif, il est parfois fait référence à la Base RIS : c'�
 
 **OPENDATA** [Observatoire des performances énergétiques](https://www.data.gouv.fr/fr/datasets/observatoire-des-performances-energetiques/) (CSTB) :  données de fichiers de simulations énergétiques (similaires au DPE en plus détaillé) pour les logements neufs.
 
-**CLOSEDATA** [Ressources sur les fichiers fonciers](https://datafoncier.cerema.fr/ressources/fichiers-fonciers) (CEREMA) : dictionnaire (notamment la page 8 qui indique la fiche référente en fonction d'une thématique), prise en main et approfondissement des informations sur les parcelles, locaux et propriétaires en France.
+**RESTRAINEDATA** [Ressources sur les fichiers fonciers](https://datafoncier.cerema.fr/ressources/fichiers-fonciers) (CEREMA) : dictionnaire (notamment la page 8 qui indique la fiche référente en fonction d'une thématique), prise en main et approfondissement des informations sur les parcelles, locaux et propriétaires en France.
 Recense les ventes de biens fonciers réalisées au cours des cinq dernières années (sauf  Mayotte et Alsace-Moselle).
 
-**CLOSEDATA** [Données DV3F](https://datafoncier.cerema.fr/ressources/donnee-dv3f) (CEREMA) : fichier des transactions immobilières fusionnée avec les Fichiers Fonciers pour l'estimation de la qualité du bâtiment en terme financiers. Tutoriel [ici.](http://doc-datafoncier.cerema.fr/dv3f/tuto/objectif_tutoriel)
+**RESTRAINEDATA** [Données DV3F](https://datafoncier.cerema.fr/ressources/donnee-dv3f) (CEREMA) : fichier des transactions immobilières fusionnée avec les Fichiers Fonciers pour l'estimation de la qualité du bâtiment en terme financiers. Tutoriel [ici.](http://doc-datafoncier.cerema.fr/dv3f/tuto/objectif_tutoriel)
 
-**CLOSEDATA** [Descriptif des données de la Caisse des dépôts](https://github.com/ecolabdata/RenovationEnergetique/blob/master/M%C3%A9tadonn%C3%A9es%20et%20dico%20bases%20CDC%20hackathon%20DHUP.xlsx) (fichier .xlsx)
+**RESTRAINEDATA** [Descriptif des données de la Caisse des dépôts](https://github.com/ecolabdata/RenovationEnergetique/blob/master/M%C3%A9tadonn%C3%A9es%20et%20dico%20bases%20CDC%20hackathon%20DHUP.xlsx) (fichier .xlsx)
 
-**CLOSEDATA** Données du [CEREN](https://www.ceren.fr/publications/les-publications-du-ceren/), notamment [Données énergie 1990-2018 du secteur tertiaire](https://www.ceren.fr/publications/telecharger-les-documents/download-id/882/) et [Données énergie 1990-2018 du secteur résidentiel ](https://www.ceren.fr/publications/telecharger-les-documents/download-id/891/) en France métropolitaine (données ouvertes sous réserve d'inscription).
+**RESTRAINEDATA** Données du [CEREN](https://www.ceren.fr/publications/les-publications-du-ceren/), notamment [Données énergie 1990-2018 du secteur tertiaire](https://www.ceren.fr/publications/telecharger-les-documents/download-id/882/) et [Données énergie 1990-2018 du secteur résidentiel ](https://www.ceren.fr/publications/telecharger-les-documents/download-id/891/) en France métropolitaine (données ouvertes sous réserve d'inscription).
 
 **OPENDATA** Données de Grenoble-Alpes Métropole :
 - Thermix, simulateur de systèmes de chauffage : descriptif des [énergies recommandées par le schéma directeur de l'énergie](https://github.com/ecolabdata/RenovationEnergetique/blob/master/GAM_Energies%20recommand%C3%A9es%20SDE.ods) (fichier .ods), [prise en main des données](https://github.com/ecolabdata/RenovationEnergetique/blob/master/191116_GT%20Thermix%20ALEC%20METRO.pptx) (fichier .pptx), [données de situation à la parcelle](https://github.com/ecolabdata/RenovationEnergetique/blob/master/GAM_thermix_parcelles.7z) (fichiers .shp compressés en .7z). Elles alimentent le site de la GAM en cours de développement [https://dev.metro-grenoble.thermix.org/](https://dev.metro-grenoble.thermix.org/).  
@@ -37,5 +37,5 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 
 **OPENDATA** Descriptif des [données mensuelles d'électricité pour les résidences principales, agrégées au code postal](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Donn%C3%A9es%20mensuelles%20%C3%A9lectricit%C3%A9%20de%20Total.xlsx) (Total Direct Energie)
 
-**CLOSEDATA** Agence nationale de l'habitat (ANAH) 
+**RESTRAINEDATA** Agence nationale de l'habitat (ANAH) 
 - [Métadonnées et descriptif des données sur les coûts des travaux](https://github.com/ecolabdata/RenovationEnergetique/blob/master/ANAH_Metadonnees_Donn%C3%A9es_subvention.xlsx)
