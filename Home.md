@@ -39,3 +39,7 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 
 **RESTRAINEDATA** Agence nationale de l'habitat (ANAH) 
 - [Métadonnées et descriptif des données sur les coûts des travaux](https://github.com/ecolabdata/RenovationEnergetique/blob/master/ANAH_Metadonnees_Donn%C3%A9es_subvention.xlsx)
+
+**OPENDATA** Ministère de la transition écologique et solidaire/Service de la donnée et des études statistiques (SDES)
+[Base de données SITADEL](https://www.statistiques.developpement-durable.gouv.fr/liste-des-permis-de-construire-des-logements) : événements concernant les projets de construction (dépôt de la demande de permis, autorisation, début des travaux). Afin de garantir la protection de la vie privée, la diffusion est pour le moment restreinte aux permis de construire déposés par les personnes morales.
+**RESTRAINEDATA** A l'occasion du hackathon, cette restriction sera levée pour les participants sous engagement de confidentialité.
