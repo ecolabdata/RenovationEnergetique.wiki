@@ -1,7 +1,7 @@
 Cette page réunit les différents éléments disponibles et parfois épars sur les données utiles dans le cadre de la préparation du [Hackathon “rénovation énergétique” des 23, 24 et 25 mars 2020](https://greentechverte.fr/2020/02/07/hackathon-renovation-energetique-les-23-24-et-25-mars-2020/). Il peut y en avoir d'autres ailleurs!
 Par ailleurs, le territoire de test est celui de Grenoble-Alpes Métropole : merci à eux!
 
-**Nota**: nous notons **RESTRAINEDATA** les données mises à disposition temporaire des participants du hackathon. Voir le règlement pour plus d'informations.
+**Nota**: nous notons **RESTRAINEDATA** les données mises à disposition temporaire des participants du hackathon sous engagement de confidentialité. Voir le règlement pour plus d'informations.
 
 **OPENDATA**
 [Les données ouvertes de la Data Session “Rénovation énergétique”](https://greentechverte.fr/2019/12/18/les-donnees-de-la-data-session-transition-energetique/) du 19 décembre 2019, notamment :
@@ -41,5 +41,6 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 - [Métadonnées et descriptif des données sur les coûts des travaux](https://github.com/ecolabdata/RenovationEnergetique/blob/master/ANAH_Metadonnees_Donn%C3%A9es_subvention.xlsx)
 
 **OPENDATA** Ministère de la transition écologique et solidaire/Service de la donnée et des études statistiques (SDES)
-[Base de données SITADEL](https://www.statistiques.developpement-durable.gouv.fr/liste-des-permis-de-construire-des-logements) : événements concernant les projets de construction (dépôt de la demande de permis, autorisation, début des travaux). Afin de garantir la protection de la vie privée, la diffusion est pour le moment restreinte aux permis de construire déposés par les personnes morales.
-**RESTRAINEDATA** A l'occasion du hackathon, cette restriction sera levée pour les participants sous engagement de confidentialité.
+* [Base de données SITADEL](https://www.statistiques.developpement-durable.gouv.fr/liste-des-permis-de-construire-des-logements) : événements concernant les projets de construction (dépôt de la demande de permis, autorisation, début des travaux). Afin de garantir la protection de la vie privée, la diffusion est pour le moment restreinte aux permis de construire déposés par les personnes morales.
+
+* **RESTRAINEDATA** A l'occasion du hackathon, cette restriction sera levée pour les participants sous engagement de confidentialité.
