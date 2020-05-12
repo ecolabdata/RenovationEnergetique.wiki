@@ -47,3 +47,6 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 
 **OPENDATA** Ministère de la transition écologique et solidaire/Direction générale énergie et climat (DGEC) et SDES
 [Données locales de consommation d’énergie](https://www.statistiques.developpement-durable.gouv.fr/donnees-locales-de-consommation-denergie) : Pour 2018, les données concernent les consommations et les points de livraison à la maille géographique de l'IRIS, de l’EPCI et de la région répartis en cinq secteurs (agriculture, industrie, tertiaire, résidentiel et non affecté) ou selon le code NAF à 2 niveaux selon les cas. Sont aussi diffusées des données à l’adresse pour les gestionnaires de réseau de transport (RTE) et de réseau de distribution de plus de 1 000 000 clients (Enedis). Ces données à l’adresse concernent les consommations et les points de livraison des bâtiments professionnels par grand secteur d’activité et de ceux du secteur résidentiel d’au moins 10 logements.
+
+**RESTRAINEDATA** Météo-France
+* Données jours unifiés : la description de la données est [ici :](http://services.meteofrance.com/e-boutique/climatologie/dju-detail.html).
