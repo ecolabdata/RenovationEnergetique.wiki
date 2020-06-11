@@ -39,7 +39,8 @@ Recense les ventes de biens fonciers réalisées au cours des cinq dernières an
 **OPENDATA** Descriptif des [données mensuelles d'électricité pour les résidences principales, agrégées au code postal](https://github.com/ecolabdata/RenovationEnergetique/blob/master/Donn%C3%A9es%20mensuelles%20%C3%A9lectricit%C3%A9%20de%20Total.xlsx) (Total Direct Energie)
 
 **RESTRAINEDATA** Agence nationale de l'habitat (ANAH) 
-- [Paquet téléchargeable](https://github.com/ecolabdata/RenovationEnergetique/blob/master/ANAH.7z) comprenant :  -- Données extraites du registre des copropriétés sur Grenoble-Alpes-Métropole;
+- [Paquet téléchargeable](https://github.com/ecolabdata/RenovationEnergetique/blob/master/ANAH.7z) comprenant :
+-- Données extraites du registre des copropriétés sur Grenoble-Alpes-Métropole;
 -- Données de coûts des travaux avec, pour les copropriétés de plus de 9 lots, l'immatriculation au registre des copropriété et donc le lien vers leurs coordonnées;
 -- Document explicatif des données du registre des copropriétés.
 - [Métadonnées et descriptif des données sur les coûts des travaux](https://github.com/ecolabdata/RenovationEnergetique/blob/master/ANAH_Metadonnees_Donn%C3%A9es_subvention.xlsx)
